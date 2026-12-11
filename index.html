@@ -39,7 +39,7 @@
     .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--green2);font-size:1.35rem}
     .card h3{margin:16px 0 7px;font-size:1.1rem}.card p{color:var(--muted);font-size:.94rem;margin:0}
     .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.pill{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 13px;font-size:.88rem;color:#40545b}
-    .work{background:#edf3ef}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .work{background:#edf3ef}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .project{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
     .project-art{height:170px;position:relative;overflow:hidden;background:
       repeating-linear-gradient(35deg,transparent 0 22px,#ffffff35 23px 25px),
@@ -59,6 +59,16 @@
     footer{padding:22px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:280px}.cards{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:560px){.navlinks{gap:12px;font-size:.78rem}.navlinks a:nth-child(2){display:none}.hero{padding:60px 0}.cards,.project-grid,.process{grid-template-columns:1fr}section{padding:56px 0}}
+    .case{background:white;border:1px solid var(--line);border-radius:15px;padding:24px;margin-bottom:18px}
+    .case-head{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+    .case h3{margin:6px 0 6px;font-size:1.35rem;letter-spacing:-.02em}.case p{color:var(--muted);margin:0}
+    .case-maps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+    .case-maps figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+    .case-maps img{width:100%;height:auto;display:block}.case-maps figcaption{font-size:.82rem;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line)}
+    .case-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .fact{background:var(--green2);border-radius:10px;padding:12px 14px;font-size:.9rem}.fact strong{display:block;color:var(--green);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+    .case-maps.single{grid-template-columns:1fr;max-width:720px;margin-left:auto;margin-right:auto}
+    @media(max-width:800px){.case-maps,.case-facts{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -94,14 +104,25 @@
 </div></section>
 
 <section class="work" id="work"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Selected work</div><h2>Project portfolio</h2><p class="sub">A few examples of the type of geospatial work I can present and deliver.</p></div>
+  <div class="section-head"><div class="eyebrow">Selected work</div><h2>Project portfolio</h2><p class="sub">Featured case study and examples of the geospatial work I deliver.</p></div>
+  <article class="case">
+    <div class="case-head"><div><div class="eyebrow">Featured case study · Kenya</div><h3>Land Cover Mapping of the Eastern Mau Forest, 2025</h3>
+      <p>Satellite image classification of the Eastern Mau Forest into four land-cover classes. Indigenous forest remains mainly in the central and south-western parts, while bare soil and herbaceous vegetation dominate the northern and eastern areas.</p></div></div>
+    <div class="case-maps single">
+      <figure><a href="mau-2025-landcover.png" target="_blank" rel="noopener"><img src="mau-2025-landcover.png" alt="2025 land cover map of the Eastern Mau Forest showing indigenous forest, exotic plantation, herbaceous vegetation and bare soil" loading="lazy"></a><figcaption>Eastern Mau Forest land cover, 2025 (click to enlarge)</figcaption></figure>
+    </div>
+    <div class="case-facts">
+      <div class="fact"><strong>Classes</strong>Indigenous forest · Exotic plantation · Herbaceous vegetation · Bare soil</div>
+      <div class="fact"><strong>Year</strong>2025</div>
+      <div class="fact"><strong>Outputs</strong>Classified land-cover map · map layout</div>
+    </div>
+  </article>
   <div class="project-grid">
-    <article class="project"><div class="project-art"></div><div class="project-body"><h3>Forest Cover & Change Mapping</h3><p>Multi-date satellite classification to assess forest-cover transitions and landscape change.</p></div></article>
-    <article class="project"><div class="project-art crop"></div><div class="project-body"><h3>Rabi Cropland & Winter Fallow</h3><p>Seasonal agricultural mapping using Sentinel-1 and Sentinel-2 time-series imagery.</p></div></article>
+        <article class="project"><div class="project-art crop"></div><div class="project-body"><h3>Rabi Cropland & Winter Fallow</h3><p>Seasonal agricultural mapping using Sentinel-1 and Sentinel-2 time-series imagery.</p></div></article>
     <article class="project"><div class="project-art water"></div><div class="project-body"><h3>Small Water-Body Monitoring</h3><p>Satellite-based extraction and monitoring of small and narrow inland water bodies.</p></div></article>
     <article class="project"><div class="project-art"></div><div class="project-body"><h3>Land-Cover Classification</h3><p>GIS-ready land-cover maps, accuracy assessment and spatial change summaries.</p></div></article>
   </div>
-  <div class="note"><strong>Portfolio note:</strong> These are service/project examples, not claims of completed client work. Replace them with your own maps, methods, study areas and results before publishing.</div>
+  <div class="note">The cards above show further areas of work I offer. More maps and case studies will be added.</div>
 </div></section>
 
 <section><div class="wrap">
