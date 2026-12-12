@@ -69,6 +69,10 @@
     .fact{background:var(--green2);border-radius:10px;padding:12px 14px;font-size:.9rem}.fact strong{display:block;color:var(--green);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
     .case-maps.single{grid-template-columns:1fr;max-width:720px;margin-left:auto;margin-right:auto}
     @media(max-width:800px){.case-maps,.case-facts{grid-template-columns:1fr}}
+    .cat-head{display:flex;align-items:center;gap:14px;margin:34px 0 14px}.cat-head:first-of-type{margin-top:0}
+    .cat-head span{width:44px;height:44px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800}
+    .cat-head h3{margin:0;font-size:1.25rem;letter-spacing:-.02em}.cat-head p{margin:0;color:var(--muted);font-size:.9rem}
+    .case-maps figure{align-self:start}
   </style>
 </head>
 <body>
@@ -104,9 +108,10 @@
 </div></section>
 
 <section class="work" id="work"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Selected work</div><h2>Project portfolio</h2><p class="sub">Featured case study and examples of the geospatial work I deliver.</p></div>
+  <div class="section-head"><div class="eyebrow">Selected work</div><h2>Project portfolio</h2><p class="sub">Case studies grouped by theme, followed by other areas of work I offer.</p></div>
+  <div class="cat-head"><span>01</span><div><h3>Land Use / Land Cover</h3><p>Kenya</p></div></div>
   <article class="case">
-    <div class="case-head"><div><div class="eyebrow">Featured case study · Kenya</div><h3>Land Cover Mapping of the Eastern Mau Forest, 2025</h3>
+    <div class="case-head"><div><div class="eyebrow">Kenya · Eastern Mau Forest</div><h3>Land Cover Mapping of the Eastern Mau Forest, 2025</h3>
       <p>Satellite image classification of the Eastern Mau Forest into four land-cover classes. Indigenous forest remains mainly in the central and south-western parts, while bare soil and herbaceous vegetation dominate the northern and eastern areas.</p></div></div>
     <div class="case-maps single">
       <figure><a href="mau-2025-landcover.png" target="_blank" rel="noopener"><img src="mau-2025-landcover.png" alt="2025 land cover map of the Eastern Mau Forest showing indigenous forest, exotic plantation, herbaceous vegetation and bare soil" loading="lazy"></a><figcaption>Eastern Mau Forest land cover, 2025 (click to enlarge)</figcaption></figure>
@@ -115,6 +120,35 @@
       <div class="fact"><strong>Classes</strong>Indigenous forest · Exotic plantation · Herbaceous vegetation · Bare soil</div>
       <div class="fact"><strong>Year</strong>2025</div>
       <div class="fact"><strong>Outputs</strong>Classified land-cover map · map layout</div>
+    </div>
+  </article>
+
+  <div class="cat-head"><span>02</span><div><h3>Water Quality</h3><p>India</p></div></div>
+  <article class="case">
+    <div class="case-head"><div><div class="eyebrow">India · Bihar</div><h3>Groundwater Quality Assessment and Mapping</h3>
+      <p>Groundwater sampling data interpolated into maps of fluoride, iron, pH and total dissolved solids, then combined into an overall groundwater quality map. A central zone shows fluoride above the WHO guideline of 1.5 mg/l and poor overall quality, while the north-east has very good quality. The result supports planning of groundwater harvesting and supply.</p></div></div>
+    <div class="case-maps">
+      <figure><a href="groundwater-quality-index.png" target="_blank" rel="noopener"><img src="groundwater-quality-index.png" alt="Groundwater quality map classified from poor to very good" loading="lazy"></a><figcaption>Overall groundwater quality, poor to very good (click to enlarge)</figcaption></figure>
+      <figure><a href="groundwater-quality.png" target="_blank" rel="noopener"><img src="groundwater-quality.png" alt="Interpolated maps of fluoride, iron, pH and total dissolved solids" loading="lazy"></a><figcaption>(A) Fluoride, (B) iron, (C) pH and (D) TDS (click to enlarge)</figcaption></figure>
+    </div>
+    <div class="case-facts">
+      <div class="fact"><strong>Parameters</strong>Fluoride 0.32–2.32 mg/l · Iron 0.06–0.29 mg/l · pH 7.04–7.51 · TDS 272–713 mg/l</div>
+      <div class="fact"><strong>Quality classes</strong>Poor · Medium · Good · Very good</div>
+      <div class="fact"><strong>Outputs</strong>Interpolated surfaces · quality zoning · planning maps</div>
+    </div>
+  </article>
+
+  <div class="cat-head"><span>03</span><div><h3>Air Quality Modelling</h3><p>Interactive web tool</p></div></div>
+  <article class="case">
+    <div class="case-head"><div><div class="eyebrow">Interactive tool · Air pollution dispersion</div><h3>PlumeLens 3D: Smokestack Pollution Dispersion Simulator</h3>
+      <p>An interactive 3D web app that shows where a smokestack's pollution lands. Users change the weather, stack design and pollution controls, watch the plume move with the wind and rise with the stack's heat, and check which neighbourhoods exceed a health guideline such as the SO₂ limit of 40 µg/m³.</p></div></div>
+    <div class="case-maps single">
+      <figure><a href="plumelens-3d.png" target="_blank" rel="noopener"><img src="plumelens-3d.png" alt="PlumeLens 3D app showing a live 3D smokestack plume with controls for emission rate, stack height and exit temperature" loading="lazy"></a><figcaption>PlumeLens 3D: live plume with source and weather controls (click to enlarge)</figcaption></figure>
+    </div>
+    <div class="case-facts">
+      <div class="fact"><strong>Inputs</strong>Emission rate · stack height and diameter · exit velocity and temperature · control efficiency</div>
+      <div class="fact"><strong>Features</strong>Ready-made scenarios · 24-hour replay · guideline exceedance check</div>
+      <div class="fact"><strong>Use</strong>Teaching · screening of industrial sources · communicating air-quality risk</div>
     </div>
   </article>
   <div class="project-grid">
